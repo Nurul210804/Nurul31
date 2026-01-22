@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Input Mahasiswa</title>
+</head>
+<body>
+    <h1>Form Input Mahasiswa</h1>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+</html>
